@@ -99,7 +99,7 @@ sales_app <- function(df) {
   cutoff <- median(df$sales)
 
   ui <- fluidPage(
-    h3("Supermarket sales - Group3 (HeinKo, AyeMoh, Mi"),
+    h3("Supermarket sales - Group3 (HeinKo, AyeMoh, Mi)"),
     fluidRow(
       column(5, selectInput("plot_name", "Plot", titles, selectize = FALSE)),
       column(3, selectInput("city", "City", c("All", sort(unique(df$city))),
